@@ -1,0 +1,345 @@
+ZOMBIE:
+  xp: 5
+  delay-seconds: 15
+  drops:
+    ROTTEN_FLESH: {min: 0, max: 2, chance: 100}
+    IRON_INGOT: {min: 1, max: 1, chance: 2.5}
+    CARROT: {min: 1, max: 1, chance: 2.5}
+    POTATO: {min: 1, max: 1, chance: 2.5}
+HUSK:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    ROTTEN_FLESH: {min: 0, max: 2, chance: 100}
+    IRON_INGOT: {min: 1, max: 1, chance: 2.5}
+    CARROT: {min: 1, max: 1, chance: 2.5}
+    POTATO: {min: 1, max: 1, chance: 2.5}
+DROWNED:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    ROTTEN_FLESH: {min: 0, max: 2, chance: 100}
+    COPPER_INGOT: {min: 1, max: 1, chance: 11}
+    NAUTILUS_SHELL: {min: 1, max: 1, chance: 3}
+SKELETON:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    BONE: {min: 0, max: 2, chance: 100}
+    ARROW: {min: 0, max: 2, chance: 100}
+STRAY:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    BONE: {min: 0, max: 2, chance: 100}
+    ARROW: {min: 0, max: 2, chance: 100}
+WITHER_SKELETON:
+  xp: 5
+  delay-seconds: 15
+  drops:
+    BONE: {min: 0, max: 2, chance: 100}
+    COAL: {min: 0, max: 1, chance: 33}
+    WITHER_SKELETON_SKULL: {min: 1, max: 1, chance: 2.5}
+CREEPER:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    GUNPOWDER: {min: 0, max: 2, chance: 100}
+SPIDER:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    STRING: {min: 0, max: 2, chance: 100}
+    SPIDER_EYE: {min: 0, max: 1, chance: 33}
+CAVE_SPIDER:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    STRING: {min: 0, max: 2, chance: 100}
+    SPIDER_EYE: {min: 0, max: 1, chance: 33}
+ENDERMAN:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    ENDER_PEARL: {min: 0, max: 1, chance: 100}
+BLAZE:
+  xp: 10
+  delay-seconds: 15
+  drops:
+    BLAZE_ROD: {min: 0, max: 1, chance: 100}
+BREEZE:
+  xp: 10
+  delay-seconds: 15
+  drops:
+    WIND_CHARGE: {min: 0, max: 1, chance: 100}
+GHAST:
+  xp: 5
+  delay-seconds: 15
+  drops:
+    GHAST_TEAR: {min: 0, max: 1, chance: 100}
+    GUNPOWDER: {min: 0, max: 2, chance: 100}
+PHANTOM:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    PHANTOM_MEMBRANE: {min: 0, max: 1, chance: 50}
+WITCH:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    GLOWSTONE_DUST: {min: 0, max: 2, chance: 100}
+    REDSTONE: {min: 0, max: 2, chance: 100}
+    SUGAR: {min: 0, max: 2, chance: 100}
+    STICK: {min: 0, max: 2, chance: 100}
+EVOKER:
+  xp: 10
+  delay-seconds: 15
+  drops:
+    TOTEM_OF_UNDYING: {min: 1, max: 1, chance: 100}
+    EMERALD: {min: 0, max: 1, chance: 100}
+VINDICATOR:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    EMERALD: {min: 0, max: 1, chance: 25}
+RAVAGER:
+  xp: 20
+  delay-seconds: 15
+  drops:
+    SADDLE: {min: 1, max: 1, chance: 100}
+GUARDIAN:
+  delay-seconds: 15
+  xp: 10
+  drops:
+    PRISMARINE_SHARD: {min: 0, max: 2, chance: 100}
+    COD: {min: 0, max: 1, chance: 40}
+    PRISMARINE_CRYSTALS: {min: 0, max: 1, chance: 33}
+SHULKER:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    SHULKER_SHELL: {min: 1, max: 1, chance: 50}
+ZOMBIFIED_PIGLIN:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    ROTTEN_FLESH: {min: 0, max: 1, chance: 100}
+    GOLD_NUGGET: {min: 0, max: 1, chance: 100}
+    GOLD_INGOT: {min: 1, max: 1, chance: 2.5}
+HOGLIN:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    PORKCHOP: {min: 2, max: 4, chance: 100}
+    LEATHER: {min: 0, max: 1, chance: 100}
+ZOGLIN:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    ROTTEN_FLESH: {min: 1, max: 3, chance: 100}
+STRIDER:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    STRING: {min: 2, max: 5, chance: 100}
+SLIME:
+  delay-seconds: 15
+  xp: 4
+  drops:
+    SLIME_BALL: {min: 0, max: 2, chance: 100}
+MAGMA_CUBE:
+  delay-seconds: 15
+  xp: 4
+  drops:
+    MAGMA_CREAM: {min: 0, max: 1, chance: 25}
+IRON_GOLEM:
+  xp: 0
+  delay-seconds: 15
+  drops:
+    IRON_INGOT: {min: 3, max: 5, chance: 100}
+    POPPY: {min: 0, max: 2, chance: 100}
+SNOW_GOLEM:
+  delay-seconds: 15
+  xp: 0
+  drops:
+    SNOWBALL: {min: 0, max: 15, chance: 100}
+PIG:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    PORKCHOP: {min: 1, max: 3, chance: 100}
+COW:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    LEATHER: {min: 0, max: 2, chance: 100}
+    BEEF: {min: 1, max: 3, chance: 100}
+MOOSHROOM:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    LEATHER: {min: 0, max: 2, chance: 100}
+    BEEF: {min: 1, max: 3, chance: 100}
+SHEEP:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    MUTTON: {min: 1, max: 2, chance: 100}
+    WHITE_WOOL: {min: 1, max: 1, chance: 100}
+CHICKEN:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    FEATHER: {min: 0, max: 2, chance: 100}
+    CHICKEN: {min: 1, max: 1, chance: 100}
+RABBIT:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    RABBIT_HIDE: {min: 0, max: 1, chance: 100}
+    RABBIT: {min: 0, max: 1, chance: 100}
+    RABBIT_FOOT: {min: 1, max: 1, chance: 10}
+HORSE:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    LEATHER: {min: 0, max: 2, chance: 100}
+DONKEY:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    LEATHER: {min: 0, max: 2, chance: 100}
+MULE:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    LEATHER: {min: 0, max: 2, chance: 100}
+LLAMA:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    LEATHER: {min: 0, max: 2, chance: 100}
+PANDA:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    BAMBOO: {min: 0, max: 2, chance: 100}
+POLAR_BEAR:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    COD: {min: 0, max: 2, chance: 75}
+    SALMON: {min: 0, max: 2, chance: 25}
+SQUID:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    INK_SAC: {min: 1, max: 3, chance: 100}
+GLOW_SQUID:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    GLOW_INK_SAC: {min: 1, max: 3, chance: 100}
+COD:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    COD: {min: 1, max: 1, chance: 100}
+    BONE_MEAL: {min: 0, max: 1, chance: 5}
+SALMON:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    SALMON: {min: 1, max: 1, chance: 100}
+    BONE_MEAL: {min: 0, max: 1, chance: 5}
+ENDERMITE:
+  delay-seconds: 15
+  xp: 3
+  drops:
+    ENDER_PEARL: {min: 0, max: 1, chance: 25}
+SILVERFISH:
+  delay-seconds: 15
+  xp: 3
+  drops: {}
+BAT:
+  delay-seconds: 15
+  xp: 1
+  drops: {}
+WOLF:
+  delay-seconds: 15
+  xp: 2
+  drops: {}
+CAT:
+  delay-seconds: 15
+  xp: 2
+  drops: {}
+FOX:
+  delay-seconds: 15
+  xp: 2
+  drops: {}
+BEE:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    HONEYCOMB: {min: 0, max: 1, chance: 50}
+TURTLE:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    TURTLE_SCUTE: {min: 0, max: 1, chance: 100}
+DOLPHIN:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    COD: {min: 0, max: 1, chance: 100}
+PUFFERFISH:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    PUFFERFISH: {min: 1, max: 1, chance: 100}
+TROPICAL_FISH:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    TROPICAL_FISH: {min: 1, max: 1, chance: 100}
+GOAT:
+  delay-seconds: 15
+  xp: 2
+  drops: {}
+CAMEL:
+  delay-seconds: 15
+  xp: 2
+  drops: {}
+TRADER_LLAMA:
+  delay-seconds: 15
+  xp: 2
+  drops:
+    LEATHER: {min: 0, max: 2, chance: 100}
+WANDERING_TRADER:
+  delay-seconds: 15
+  xp: 2
+  drops: {}
+VILLAGER:
+  delay-seconds: 15
+  xp: 2
+  drops: {}
+ZOMBIE_VILLAGER:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    ROTTEN_FLESH: {min: 0, max: 2, chance: 100}
+PIGLIN:
+  delay-seconds: 15
+  xp: 5
+  drops:
+    GOLD_NUGGET: {min: 0, max: 1, chance: 100}
+WARDEN:
+  delay-seconds: 15
+  xp: 20
+  drops:
+    SCULK_SHRIEKER: {min: 1, max: 1, chance: 100}
+ELDER_GUARDIAN:
+  delay-seconds: 15
+  xp: 20
+  drops:
+    PRISMARINE_SHARD: {min: 0, max: 2, chance: 100}

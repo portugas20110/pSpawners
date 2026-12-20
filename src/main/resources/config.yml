@@ -1,0 +1,75 @@
+egomarket:
+  integracao: true
+  refresh-seconds: 30
+mob-delay-seconds: 15
+check-interval-ticks: 20
+autosave-minutes: 5
+max-stack: 100
+explosion-protect: true
+convert-vanilla-on-place: false
+spawner:
+  required-player-range: 16
+  max-nearby-entities: 0
+storage:
+  max-items: 100000
+sell:
+  cooldown-seconds: 0
+  use-sksell: true
+break:
+  silk-touch-required: true
+  admin-bypass: true
+  op-creative-bypass: true
+  drop-type: PLUGIN
+  stack-one-by-one: true
+  give-stored-items-to-player: true
+  sneak-drops-xp: true
+looting:
+  max-level: 3
+  extra-amount-per-level: 1
+  chance-bonus-per-level: 1.0
+fire-aspect:
+  max-level: 2
+cooked-map:
+  BEEF: COOKED_BEEF
+  PORKCHOP: COOKED_PORKCHOP
+  CHICKEN: COOKED_CHICKEN
+  MUTTON: COOKED_MUTTON
+  RABBIT: COOKED_RABBIT
+  COD: COOKED_COD
+  SALMON: COOKED_SALMON
+  POTATO: BAKED_POTATO
+  KELP: DRIED_KELP
+item-lore:
+  - ""
+  - "<gray>Coloque no chao para armazenar"
+  - "<gray>os drops de <white>%mob%<gray>."
+  - ""
+  - "<yellow>Botao direito <gray>no spawner abre o menu"
+messages:
+  prefix: "<gradient:#f7971e:#ffd200>pSpawners</gradient> <dark_gray>> <gray>"
+  item-name: "<gradient:#f7971e:#ffd200>%mob% Spawner</gradient>"
+  no-permission: "<red>Voce nao tem permissao."
+  need-silk-touch: "<red>Voce precisa de ferramenta com <white>Toque Suave <red>para quebrar este spawner."
+  stack-added: "<green>+%amount% spawner(s)! <gray>Total: <white>%stack%"
+  stack-max: "<red>Este spawner atingiu o limite <gray>(%max%)<red>."
+  stack-removed: "<green>Voce removeu 1 spawner. <gray>Restam: <white>%stack%"
+  sold: "<green>Voce vendeu <white>%items% <green>item(ns) por <dark_green>$%amount%<green>."
+  nothing-to-sell: "<red>Nao ha itens vendaveis neste spawner."
+  sell-cooldown: "<red>Aguarde <white>%seconds%s<red> para vender novamente."
+  no-economy: "<red>Nenhuma economia compativel encontrada. Instale Vault e um plugin de economia."
+  economy-error: "<red>Nao foi possivel concluir a venda: <white>%error%"
+  unknown-error: "desconhecido"
+  inventory-full: "<red>Seu inventario esta cheio. Libere espaco e tente novamente."
+  xp-collected: "<green>Voce coletou <white>%xp% <green>de XP."
+  no-xp: "<red>Nao ha XP armazenado."
+  spawner-enabled: "<green>Spawner ativado."
+  spawner-disabled: "<red>Spawner desativado."
+  invalid-book: "<red>Use livro encantado de <white>%enchant% <red>nivel 1 a %max%."
+  usage: "<yellow>Uso: /pspawners [give|reload]"
+  usage-give: "<yellow>Uso: /pspawners give [jogador] [mob] [quantidade]"
+  player-not-found: "<red>Jogador nao encontrado."
+  filter-blocked: "<green>%material% <gray>bloqueado - nao caira mais neste spawner."
+  filter-unblocked: "<green>%material% <gray>desbloqueado - caira normalmente neste spawner."
+  invalid-mob: "<red>Spawner invalido. Use um mob do mobs.yml."
+  given: "<green>Voce deu <white>%amount%x %mob% Spawner <green>para <white>%player%<green>."
+  reloaded: "<green>Configuracoes recarregadas."

@@ -1,0 +1,26 @@
+name: pSpawners
+version: 1.0.0-BETA
+main: pspawners.PSpawners
+api-version: '1.21'
+authors: [portugas20110]
+description: Spawners que armazenam drops, XP e vendem com os precos do SKSell ou Vault.
+softdepend: [Vault, SKSell]
+commands:
+  pspawners:
+    description: Comandos administrativos do pSpawners
+    usage: /pspawners <give|reload>
+    aliases: [pspawner]
+    permission: pspawners.admin
+permissions:
+  pspawners.admin:
+    description: Acesso aos comandos administrativos
+    default: op
+  pspawners.use:
+    description: Abrir e usar os menus dos spawners
+    default: true
+  pspawners.sell:
+    description: Vender os itens armazenados
+    default: true
+  pspawners.break:
+    description: Quebrar spawners administrados
+    default: true

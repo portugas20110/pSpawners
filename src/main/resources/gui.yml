@@ -1,0 +1,172 @@
+menu:
+  size: 27
+  title: "<gradient:#f7971e:#ffd200>%mob% Spawner</gradient>"
+  status-on: "<gradient:#11998e:#38ef7d>Ativo</gradient>"
+  status-off: "<gradient:#cb2d3e:#ef473a>Desativado</gradient>"
+  filler:
+    material: AIR
+    name: " "
+  info:
+    slot: 4
+    material: SPAWNER
+    name: "<gradient:#f7971e:#ffd200>%mob% Spawner</gradient>"
+    lore:
+      - ""
+      - "<gray>Pilha <dark_gray>> <white>%stack%"
+      - "<gray>Itens <dark_gray>> <white>%items%<dark_gray>/<white>%cap%"
+      - "<gray>XP <dark_gray>> <white>%xp%"
+      - "<gray>Intervalo <dark_gray>> <white>%delay%s"
+      - "<gray>Estado <dark_gray>> %status%"
+  xp:
+    slot: 13
+    material: EXPERIENCE_BOTTLE
+    name: "<gradient:#11998e:#38ef7d>Coletar XP</gradient>"
+    lore:
+      - ""
+      - "<gray>XP armazenado <dark_gray>> <white>%xp%"
+      - "<gray>Conserta itens com Remendo na"
+      - "<gray>segunda mao e nas armaduras."
+      - ""
+      - "<yellow>Clique para coletar"
+  toggle:
+    slot: 22
+    on:
+      material: LIME_DYE
+      name: "<gradient:#11998e:#38ef7d>Spawner ativado</gradient>"
+      lore:
+        - ""
+        - "<yellow>Clique para desativar"
+    off:
+      material: GRAY_DYE
+      name: "<gradient:#cb2d3e:#ef473a>Spawner desativado</gradient>"
+      lore:
+        - ""
+        - "<yellow>Clique para ativar"
+  looting:
+    slot: 10
+    empty:
+      material: BOOK
+      name: "<gradient:#8e2de2:#4a00e0>Slot de Looting</gradient>"
+      lore:
+        - ""
+        - "<gray>Arraste um livro de Looting"
+        - "<gray>nivel 1 a %max% aqui para"
+        - "<gray>aumentar os drops."
+    filled:
+      name: "<gradient:#8e2de2:#4a00e0>Looting %level%</gradient>"
+      lore:
+        - ""
+        - "<gray>Drops aumentados no spawner."
+        - ""
+        - "<yellow>Clique com a mao vazia para remover"
+  fire:
+    slot: 16
+    empty:
+      material: BLAZE_POWDER
+      name: "<gradient:#ff512f:#f09819>Slot de Fire Aspect</gradient>"
+      lore:
+        - ""
+        - "<gray>Arraste um livro de Fire Aspect"
+        - "<gray>nivel 1 a %max% aqui para"
+        - "<gray>dropar itens cozidos."
+    filled:
+      name: "<gradient:#ff512f:#f09819>Fire Aspect %level%</gradient>"
+      lore:
+        - ""
+        - "<gray>Drops cozidos ativos."
+        - ""
+        - "<yellow>Clique com a mao vazia para remover"
+  storage:
+    slot: 12
+    material: CHEST
+    name: "<gradient:#00c6ff:#0072ff>Armazenamento</gradient>"
+    lore:
+      - ""
+      - "<gray>Itens guardados <dark_gray>> <white>%items%"
+      - "<gray>Valor estimado <dark_gray>> <green>$%value%"
+      - ""
+      - "<yellow>Clique para abrir"
+  sell:
+    slot: 14
+    material: GOLD_INGOT
+    name: "<gradient:#f7971e:#ffd200>Vender tudo</gradient>"
+    lore:
+      - ""
+      - "<gray>Valor total <dark_gray>> <green>$%value%"
+      - "<gray>Usa os precos do <white>SKSell<gray>."
+      - ""
+      - "<yellow>Clique para vender"
+storage:
+  size: 54
+  title: "<gradient:#00c6ff:#0072ff>Armazenamento</gradient> <dark_gray>- <white>%mob%"
+  filler:
+    material: AIR
+    name: " "
+  item-lore:
+    - ""
+    - "<gray>Quantidade <dark_gray>> <white>%total%"
+    - "<gray>Preco <dark_gray>> <green>$%price%"
+    - "<gray>Valor <dark_gray>> <green>$%value%"
+    - ""
+    - "<yellow>Clique <gray>para pegar 1 stack"
+    - "<yellow>Shift + clique <gray>para pegar tudo"
+  prev:
+    slot: 46
+    material: ARROW
+    name: "<gradient:#f7971e:#ffd200>Pagina anterior</gradient>"
+    lore:
+      - "<gray>Pagina <white>%page%<dark_gray>/<white>%pages%"
+  back:
+    slot: 45
+    material: ARROW
+    name: "<gradient:#cb2d3e:#ef473a>Voltar</gradient>"
+    lore:
+      - "<gray>Volta ao menu do spawner"
+  close:
+    slot: 49
+    material: BARRIER
+    name: "<gradient:#cb2d3e:#ef473a>Fechar</gradient>"
+    lore:
+      - "<gray>Fecha o armazenamento"
+  sell:
+    slot: 50
+    material: GOLD_INGOT
+    name: "<gradient:#f7971e:#ffd200>Vender tudo</gradient>"
+    lore:
+      - ""
+      - "<gray>Valor total <dark_gray>> <green>$%value%"
+      - "<gray>Usa os precos do <white>SKSell<gray>."
+      - ""
+      - "<yellow>Clique para vender"
+  next:
+    slot: 53
+    material: ARROW
+    name: "<gradient:#f7971e:#ffd200>Proxima pagina</gradient>"
+    lore:
+      - "<gray>Pagina <white>%page%<dark_gray>/<white>%pages%"
+  funnel:
+    slot: 48
+    material: HOPPER
+    name: "<gradient:#f7971e:#ffd200>Gerenciar Bloqueios</gradient>"
+    lore:
+      - ""
+      - "<gray>Bloqueie os drops que"
+      - "<gray>nao deseja que caiam."
+      - ""
+      - "<yellow>Clique para abrir"
+filter:
+  size: 45
+  title: "<gradient:#f7971e:#ffd200>Filtro de Drops</gradient>"
+  divider:
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+  block-lore:
+    - "<gray>Clique para BLOQUEAR este drop"
+  unblock-lore:
+    - "<gray>Clique para DESBLOQUEAR este drop"
+  back:
+    slot: 40
+    material: ARROW
+    name: "<gradient:#11998e:#38ef7d>Voltar</gradient>"
+    lore:
+      - "<gray>Volta ao armazenamento"

@@ -1,0 +1,6 @@
+target/
+*.bak
+*.bak2
+*.tmp
+.idea/
+*.iml
