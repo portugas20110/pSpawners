@@ -36,6 +36,12 @@ public final class Util {
     private static final Pattern LEGACY = Pattern.compile("&([0-9a-fA-Fk-oK-OrR])");
     private static final Pattern HASH = Pattern.compile("^[0-9a-fA-F]{64}$");
     private static final Pattern URL = Pattern.compile("^https?://\\S+$", Pattern.CASE_INSENSITIVE);
+    private static final Pattern GLYPHS = Pattern.compile(
+            "\\\\u\\{([0-9a-fA-F]{1,6})}"
+                    + "|\\\\u([0-9a-fA-F]{4})"
+                    + "|\\\\U([0-9a-fA-F]{8})"
+                    + "|&#[xX]([0-9a-fA-F]{1,6});"
+                    + "|&#([0-9]{1,7});");
 
     private Util() {
     }
@@ -67,10 +73,34 @@ public final class Util {
         };
     }
 
+    private static String glyphs(String text) {
+        if (text.indexOf('\\') < 0 && !text.contains("&#")) {
+            return text;
+        }
+        Matcher matcher = GLYPHS.matcher(text);
+        StringBuilder sb = new StringBuilder();
+        while (matcher.find()) {
+            String group = matcher.group(1) != null ? matcher.group(1)
+                    : matcher.group(2) != null ? matcher.group(2)
+                    : matcher.group(3) != null ? matcher.group(3)
+                    : matcher.group(4) != null ? matcher.group(4)
+                    : matcher.group(5);
+            String out = matcher.group();
+            long code = Long.parseLong(group, matcher.group(5) != null ? 10 : 16);
+            if (code <= Character.MAX_CODE_POINT && (code < Character.MIN_SURROGATE || code > Character.MAX_SURROGATE)) {
+                out = new String(Character.toChars((int) code));
+            }
+            matcher.appendReplacement(sb, Matcher.quoteReplacement(out));
+        }
+        matcher.appendTail(sb);
+        return sb.toString();
+    }
+
     public static Component color(String text) {
         if (text == null || text.isEmpty()) {
             return Component.empty().decoration(TextDecoration.ITALIC, false);
         }
+        text = glyphs(text);
         try {
             String converted = HEX.matcher(text).replaceAll("<#$1>");
             Matcher matcher = LEGACY.matcher(converted);

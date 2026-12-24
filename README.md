@@ -14,6 +14,7 @@ Repositorio: https://github.com/portugas20110/pSpawners
 - Integracao com os valores do `/sell` do **SKSell**: usa o preco da tabela (`PriceTable.price`) multiplicado pelo fator do jogador (`SellService.rateFor`).
 - Fallback de precos por `prices.yml` e EgoMarket quando o SKSell nao esta instalado.
 - Suporte a texturas de cabeca por Base64, URL, hash de textura, JSON ou prefixos `base64:`, `url:`, `hash:`, `texture:` e `skin:`.
+- Suporte a glyphs de resource pack em nomes, lore, titulos e mensagens: caractere real, `\uE001`, `\u{E001}`, `\U0000E001`, `&#xE001;` ou `&#57345;`.
 - Shift + quebrar o spawner derruba todos os itens armazenados no chao.
 - Filtro de drops para bloquear/desbloquear materiais.
 - Comandos: `/pspawners give <jogador> <mob> [quantidade]` e `/pspawners reload`.
@@ -54,6 +55,8 @@ Formatos aceitos:
 - `url:https://...` ou a URL completa
 - `texture:<valor>` ou `skin:<valor>`
 - JSON `{"textures":{"SKIN":{"url":"https://..."}}}`
+
+Glyphs do resource pack (Nexo/Oraxen/ItemsAdder) funcionam em `name`, `lore`, titulos e mensagens. Use o caractere real ou escapes como `\uE001`, `\u{E001}`, `\U0000E001`, `&#xE001;` e `&#57345;`. Cores hex como `&#FFD700` continuam funcionando.
 
 ## Integracao com SKSell
 
